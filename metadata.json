@@ -1,0 +1,5 @@
+{
+  "name": "React Fire Drawing App",
+  "description": "A web-based drawing application inspired by FireAlpaca, built with React and Tailwind CSS. It features a multi-layer canvas, various drawing tools like brush and eraser, color and size selection, and undo/redo functionality.",
+  "requestFramePermissions": []
+}
